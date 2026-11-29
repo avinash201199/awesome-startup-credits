@@ -212,6 +212,8 @@ Smart founders **sequence** applications to maximize runway. A common path:
 
 - [AI Credit Radar](https://aicreditradar.com/) - Searchable, dated list of free AI API tiers, signup credits and AI startup programs.
 
+- [DevDeals](https://devdeals.dev/) - Dated list of startup programs, promo codes and student discounts for AI and developer tools, each linked to its official source.
+
 ---
 
 ## Contributing

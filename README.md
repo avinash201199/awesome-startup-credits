@@ -145,6 +145,7 @@ Essential for B2B startups selling to enterprise (SOC 2, ISO 27001).
 |---------|-------|-------------|-------|
 | **[Twilio for Startups](https://www.twilio.com/en-us/startups)** | API credits (SMS, voice, WhatsApp, video) | Startup program | + education & Signal Conf access. |
 | **[Twilio Segment for Startups](https://segment.com/industry/startups/)** | Team Plan free up to 2 yrs + $1M partner software | <2 yrs old, <$5M raised | Bundles AWS, Intercom, Amplitude. |
+| **[Meetful Startup Perks](https://meetful.com/perks)** | 1 month Meetful Premium free (3 months for funded teams) | Startups & builders, no card required | Instant browser video calls, Zoom/Meet/Teams AI notetaker, MCP agents. |
 
 ---
 

@@ -211,6 +211,7 @@ Smart founders **sequence** applications to maximize runway. A common path:
 ## Related Resources
 
 - [AI Credit Radar](https://aicreditradar.com/) - Searchable, dated list of free AI API tiers, signup credits and AI startup programs.
+- [Free LLM API Hub](https://freellmapihub.com/) - Open dataset (MIT) of free tiers and trial credits across LLM and AI API providers, each dated and sourced, with a JSON API and an MCP server.
 
 ---
 

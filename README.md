@@ -84,7 +84,7 @@ If you're building AI products, these credits go directly toward inference, trai
 | **[PostHog](https://posthog.com/startups)** | 1 yr free Growth plan, up to 1.2B events / 200K MTUs | Early-stage | Product analytics. |
 | **[Muscula](https://muscula.com/)** | Free for one website or app; Business ($14/mo) | Available to all developers and startups | AI-powered observability platform with MCP and CLI integration for error monitoring and debugging. |
 | **[Clerk for Startups](https://clerk.com/startups)** | Clerk Pro features at a discount | Up to 1 year after launch, up to $5M in funding | 50K monthly retained users are already free on every plan |
-| **[Truto for Startups](https://truto.one/startups)** | $10K in credits for 6 months; pays for the Pro add-on and API calls | Recognized accelerator (YC, Techstars or other), under $10M raised, no referral needed | Unified API, 1,400+ integrations and MCP servers for AI agents and B2B SaaS. |
+| **[Truto for Startups](https://truto.one/startups)** | $10K in credits for 6 months; pays for the Pro add-on and API calls | Recognized accelerator (YC, Techstars or other), under $10M raised, no referral needed | MCP servers, pass-through APIs and unified APIs across 1,400+ integrations, for AI agents and B2B SaaS. |
 
 ---
 

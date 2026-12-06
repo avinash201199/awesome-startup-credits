@@ -212,6 +212,14 @@ Smart founders **sequence** applications to maximize runway. A common path:
 
 - [AI Credit Radar](https://aicreditradar.com/) - Searchable, dated list of free AI API tiers, signup credits and AI startup programs.
 
+### Directories & Aggregators
+
+Free directories that track programs from many providers. To be listed here, a directory must be free to browse without an account, link every listing to the provider's official program page, and show when each listing was last checked.
+
+| Directory | Scope | Free / Signup | Languages | Last-checked dates | Official links |
+|-----------|-------|---------------|-----------|--------------------|----------------|
+| **[StarterPerks](https://starterperks.com/)** | 82 startup programs (cloud & AI API credits, SaaS discounts, free plans) + 28 student perks | Free, no signup | EN, ES, PT, FR, DE, TR | Yes | Yes |
+
 ---
 
 ## Contributing

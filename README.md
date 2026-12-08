@@ -136,6 +136,7 @@ Essential for B2B startups selling to enterprise (SOC 2, ISO 27001).
 | **[Vanta](https://www.vanta.com/)** | Startup discounts | Via partner/VC | SOC 2 / ISO automation. |
 | **[Drata](https://drata.com/)** | Startup discounts | Via partner/VC | Compliance automation. |
 | **[1Password for Startups](https://1password.com/)** | Free/discounted | Eligible startups | Password / secrets mgmt. |
+| **[secuveri Startup Program](https://secuveri.com/startups)** | Up to CHF 5,000 in verification credits (12 months), 50% off in year two | Founded in the last five years, raised under CHF 5M; apply directly | Identity and age verification API (KYC, NFC, liveness), EU data hosting. |
 
 ---
 

@@ -92,6 +92,7 @@ If you're building AI products, these credits go directly toward inference, trai
 | Program | Offer | Eligibility | Notes |
 |---------|-------|-------------|-------|
 | **[Estuary for Startups](https://estuary.dev/startup/)** | Up to $2,000 credits over 1 year | <$5M in funding | Real-time/batch data movement platform. |
+| **[lobstr.io for Startups](https://www.lobstr.io/startups)** | 2x the credits of any annual plan for 12 months, up to $10K | <$10M raised, <50 people, founded <5 years ago, new customers | Web data API: structured data from websites as JSON, via REST API, MCP server, n8n or Make. |
 | **[MongoDB for Startups](https://www.mongodb.com/startups)** | Atlas credits + Voyage AI tokens + GTM support | Via VC/accelerator or direct | Document DB. |
 | **[Redis for Startups](https://redis.io/)** | Up to $25K Redis Cloud + AI consult | Startup program | Caching / vector. |
 | **[Neo4j Aura](https://neo4j.com/)** | Aura credits + expert guidance | Startup program | Graph database for AI. |

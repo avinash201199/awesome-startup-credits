@@ -1,4 +1,5 @@
-# Awesome Startup Credits
+Twilio Segment for Startups
+| **[SMSBoosting](https://smsboosting.com)** | 50 free trial credits, no credit card required | Open to all new signups | International SMS API for OTP, transactional and notification messages across 220+ countries, REST + MCP for AI agents; no US 10DLC registration required. |# Awesome Startup Credits
 
 > A curated list of programs offering **free credits, perks, and discounts** for startups — cloud infrastructure, AI/ML APIs, developer tools, SaaS, fintech, and more.
 

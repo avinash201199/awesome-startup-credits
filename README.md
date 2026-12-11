@@ -64,6 +64,7 @@ If you're building AI products, these credits go directly toward inference, trai
 | **[Perplexity](https://www.perplexity.ai/)** | API credits | Startup program | Search/answer engine API. |
 | **[AssemblyAI](https://www.assemblyai.com/)** | Up to $150K API credits | Early-stage | Speech-to-text / voice AI. |
 | **[Baseten](https://www.baseten.co/)** | Up to $25K (deployments) + $2.5K (model APIs) | Startup program | Model serving/inference. |
+| **[Logits Startup Program](https://logits.com/startups)** | $5K to $100K inference credits | AI startups, by stage; partner accelerators | Open models on one OpenAI-compatible API; engineering help on a custom model at Scale and Partner. |
 | **[Contextual AI](https://contextual.ai/)** | $1.5K credits + expert support | Via Google Cloud perks | RAG platform. |
 | **[Arize AI](https://arize.com/)** | 3 months free (AX Pro) | Startup program | AI/LLM observability. |
 

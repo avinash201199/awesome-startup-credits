@@ -211,6 +211,7 @@ Smart founders **sequence** applications to maximize runway. A common path:
 ## Related Resources
 
 - [AI Credit Radar](https://aicreditradar.com/) - Searchable, dated list of free AI API tiers, signup credits and AI startup programs.
+- [IndiePerks](https://indieperks.dev/) - Open-source tracker of startup credits and free tiers indie developers can apply for themselves, with last-verified dates, over-limit behavior and VC-backing requirements; re-checked daily against official pricing pages.
 
 ---
 

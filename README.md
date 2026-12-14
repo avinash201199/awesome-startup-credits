@@ -145,6 +145,7 @@ Essential for B2B startups selling to enterprise (SOC 2, ISO 27001).
 |---------|-------|-------------|-------|
 | **[Twilio for Startups](https://www.twilio.com/en-us/startups)** | API credits (SMS, voice, WhatsApp, video) | Startup program | + education & Signal Conf access. |
 | **[Twilio Segment for Startups](https://segment.com/industry/startups/)** | Team Plan free up to 2 yrs + $1M partner software | <2 yrs old, <$5M raised | Bundles AWS, Intercom, Amplitude. |
+| **[SMSBoosting](https://smsboosting.com)** | 50 free trial credits, no credit card required | Open to all new signups | International SMS API for OTP, transactional and notification messages across 220+ countries, REST + MCP for AI agents; no US 10DLC registration required. |
 
 ---
 

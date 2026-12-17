@@ -40,7 +40,7 @@ The big cloud providers subsidize startups heavily to win long-term infrastructu
 | **[Google for Startups Cloud Program](https://cloud.google.com/startup)** | $100K (Start)  $200K–$350K (Scale tier) | Higher tiers via accelerator/VC partnership | Includes Firebase, AI platform, and 30+ partner perks. |
 | **[Oracle for Startups](https://www.oracle.com/startup/)** | $100K OCI credits + 70% discount | Open application | $500 free to start. |
 | **[IBM Cloud for Startups](https://www.ibm.com/cloud)** | Varies by region/partner | Partner-referred | watsonx AI access. |
-| **[DigitalOcean Hatch](https://www.digitalocean.com/hatch)** | Up to $100K | Early-stage startups | Simpler infra, developer-friendly. |
+| **[DigitalOcean Startups (formerly Hatch)](https://www.digitalocean.com/startups)** | Partner-awarded; amount not published | Applications paused until early 2027 | Existing members keep benefits; core credits exclude GPU Droplets. |
 | **[Cloudflare for Startups](https://www.cloudflare.com/forstartups/)** | Varies (perks bundle) | Accelerator/partner | Workers, R2, CDN, security. |
 | **[Alibaba Cloud Startup Catalyst](https://www.alibabacloud.com/)** | Up to $120K | Open application | Strong for APAC. |
 | **[Scaleway](https://www.scaleway.com/)** | Varies | EU-focused programs | European data residency. |

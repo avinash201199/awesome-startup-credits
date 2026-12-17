@@ -36,7 +36,7 @@ The big cloud providers subsidize startups heavily to win long-term infrastructu
 | Program | Credits (up to) | Eligibility | Notes |
 |---------|----------------|-------------|-------|
 | **[AWS Activate](https://aws.amazon.com/activate/)** | $1K (self-serve)  $100K (Portfolio)  $300K (Gen AI tier) | $1K open to all; higher tiers require VC/accelerator/incubator affiliation | Largest & oldest program. Credits valid ~2 years. Bedrock AI model credits available. |
-| **[Microsoft for Startups Founders Hub](https://www.microsoft.com/en-us/startups)** | $1K–$5K (self-serve)  $150K (Investor Network) | $1K–$5K open to all, no VC required | Best self-serve entry point. Includes Azure OpenAI Service, M365, GitHub Enterprise. |
+| **[Microsoft for Startups](https://www.microsoft.com/en-us/startups)** | $200 at signup → $5K after business verification → up to $150K via usage milestones | No investor required; $5K step requires a registered legal entity | Formerly Founders Hub. |
 | **[Google for Startups Cloud Program](https://cloud.google.com/startup)** | $100K (Start)  $200K–$350K (Scale tier) | Higher tiers via accelerator/VC partnership | Includes Firebase, AI platform, and 30+ partner perks. |
 | **[Oracle for Startups](https://www.oracle.com/startup/)** | $100K OCI credits + 70% discount | Open application | $500 free to start. |
 | **[IBM Cloud for Startups](https://www.ibm.com/cloud)** | Varies by region/partner | Partner-referred | watsonx AI access. |

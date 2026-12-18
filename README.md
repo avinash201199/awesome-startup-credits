@@ -63,6 +63,7 @@ If you're building AI products, these credits go directly toward inference, trai
 | **[ElevenLabs](https://elevenlabs.io/)** | API credits | Startup program | Voice/audio AI. |
 | **[Perplexity](https://www.perplexity.ai/)** | API credits | Startup program | Search/answer engine API. |
 | **[AssemblyAI](https://www.assemblyai.com/)** | Up to $150K API credits | Early-stage | Speech-to-text / voice AI. |
+| **[Giggy Grants](https://giggy.ai/giggy-grants)** | Up to $10K (1:1 matching credits) | Open application; early-stage voice AI builders | Text-to-speech (233 languages, from $0.60/1M chars) and speech-to-text (from $0.02/hr). Matching credits apply to qualifying purchases. |
 | **[Baseten](https://www.baseten.co/)** | Up to $25K (deployments) + $2.5K (model APIs) | Startup program | Model serving/inference. |
 | **[Contextual AI](https://contextual.ai/)** | $1.5K credits + expert support | Via Google Cloud perks | RAG platform. |
 | **[Arize AI](https://arize.com/)** | 3 months free (AX Pro) | Startup program | AI/LLM observability. |

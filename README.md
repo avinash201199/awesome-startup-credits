@@ -211,6 +211,7 @@ Smart founders **sequence** applications to maximize runway. A common path:
 ## Related Resources
 
 - [AI Credit Radar](https://aicreditradar.com/) - Searchable, dated list of free AI API tiers, signup credits and AI startup programs.
+- [Startup Credits](https://startupcredits.fyi/) - Free directory of 270+ startup credit programs with eligibility, value and which need no investor, plus a prompt that has your coding agent apply.
 
 ---
 

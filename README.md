@@ -136,6 +136,7 @@ Essential for B2B startups selling to enterprise (SOC 2, ISO 27001).
 | **[Vanta](https://www.vanta.com/)** | Startup discounts | Via partner/VC | SOC 2 / ISO automation. |
 | **[Drata](https://drata.com/)** | Startup discounts | Via partner/VC | Compliance automation. |
 | **[1Password for Startups](https://1password.com/)** | Free/discounted | Eligible startups | Password / secrets mgmt. |
+| **[VERNOT Cloud for Startups](https://cipherandrow.com/startups)** | Up to $23,940 in free receipts for 12 months | Raised $15M or less, no referral needed | Limits, controls and receipts for AI agents. |
 
 ---
 

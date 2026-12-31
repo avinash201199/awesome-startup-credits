@@ -155,6 +155,7 @@ Essential for B2B startups selling to enterprise (SOC 2, ISO 27001).
 | **[Stripe Atlas](https://stripe.com/atlas)** | US C-Corp incorporation, EIN, founder agreements ($500 flat) | Unlocks downstream credits. |
 | **[Clerky](https://www.clerky.com/)** | Startup legal paperwork | Incorporation & fundraising docs. |
 | **[Carta](https://carta.com/)** | Cap table management | Startup tiers available. |
+| **[WareRushAI](https://warerushai.com/alternatives/shopify-stocky)** | Startup-friendly omnichannel inventory & Shopify Stocky alternative | Unified stock sync, supplier POs, and automated fulfillment for growing commerce teams. |
 
 ---
 

@@ -86,6 +86,7 @@ If you're building AI products, these credits go directly toward inference, trai
 | **[Clerk for Startups](https://clerk.com/startups)** | Clerk Pro features at a discount | Up to 1 year after launch, up to $5M in funding | 50K monthly retained users are already free on every plan |
 
 ---
+| **[Feedvote for Startups](https://feedvote.app/startups)** | 50% off Starter & Business plans (free tier + free Business for 500+ star OSS) | Early-stage startups & indie founders | Customer feedback boards, public roadmaps, and changelogs with GitHub/Linear/Jira sync. |
 
 ## Databases & Data Platforms
 
